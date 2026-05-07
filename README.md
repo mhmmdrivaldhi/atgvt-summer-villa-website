@@ -1,36 +1,179 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Luxury Resort Landing Page
 
-## Getting Started
+Modern luxury landing page built with **Next.js 16**, **TypeScript**, and **TailwindCSS** using a **Classic Summer Luxury** aesthetic combined with **Minimalist Glossymorphism UI**.
 
-First, run the development server:
+---
+
+## ✨ Preview Concept
+
+This project is inspired by:
+
+- Tropical luxury resorts
+- Sunset ocean ambience
+- Infinity pool aesthetics
+- Warm cinematic lighting
+- Glassmorphism & minimalist interface
+- Premium hospitality websites
+
+---
+
+# 🚀 Tech Stack
+
+- Next.js 16 (App Router)
+- TypeScript
+- TailwindCSS
+- Framer Motion
+- Lucide React
+- Responsive Design
+
+---
+
+# 🎯 Features
+
+- Responsive Landing Page
+- Sticky Transparent Navbar
+- Luxury Hero Section
+- Elegant About Section
+- Interactive Gallery
+- Contact Form UI
+- Modern Footer
+- Glassmorphism Design
+- Smooth Scrolling Navigation
+- Mobile Friendly Layout
+
+---
+
+# 📁 Folder Structure
+
+```bash
+src/
+│
+├── app/
+│   ├── globals.css
+│   ├── layout.tsx
+│   └── page.tsx
+│
+├── components/
+│   ├── navbar.tsx
+│   ├── hero.tsx
+│   ├── about.tsx
+│   ├── gallery.tsx
+│   ├── contact.tsx
+│   └── footer.tsx
+│
+├── public/
+│   └── images/
+│
+└── styles/
+```
+
+---
+
+# ⚙️ Installation
+
+Clone repository:
+
+```bash
+git clone https://github.com/mhmmdrivaldhi/atgvt-summer-villa-website.git
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Run development server:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open browser:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```bash
+http://localhost:3000
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+---
 
-## Learn More
 
-To learn more about Next.js, take a look at the following resources:
+# 🧩 Main Sections
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Navbar
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- Sticky navigation
+- Blur glass effect
+- Mobile responsive menu
 
-## Deploy on Vercel
+## Hero
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+- Fullscreen luxury banner
+- Sunset atmosphere
+- CTA button
+- Background image
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## About
+
+- Luxury resort introduction
+- Two-column responsive layout
+- Statistic cards
+
+## Gallery
+
+- Responsive image grid
+- Hover zoom effect
+- Rounded glossy cards
+
+## Contact
+
+- Luxury contact form
+- Glassmorphism input design
+- Responsive layout
+
+## Footer
+
+- Minimalist footer
+- Navigation links
+- Social icons
+
+---
+
+# 📦 Recommended Libraries
+
+Install animation & icon packages:
+
+```bash
+npm install framer-motion lucide-react
+```
+
+---
+
+# 📱 Responsive Design
+
+This project supports:
+
+- Desktop
+- Tablet
+- Mobile Devices
+
+
+# 🏝️ Design Style
+
+- Luxury Minimalist
+- Tropical Summer
+- Glassmorphism
+- Soft Blur UI
+- Premium Hospitality Feel
+
+---
+
+# 🔮 Future Improvements
+
+- Dark/Light Mode
+- Booking System
+- CMS Integration
+- API Integration
+- Gallery Animation
+- Realtime Contact Form
+- Backend Integration (Golang API)
